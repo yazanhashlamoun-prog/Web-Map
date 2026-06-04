@@ -1,0 +1,139 @@
+/* ---------- Global Settings ---------- */
+body {
+    margin: 0;
+    padding: 0;
+}
+html, body, #map {
+    height: 100%;
+    width: 100vw;
+}
+
+/* ---------- Legend Control ---------- */
+.custom-legend {
+    padding: 12px 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.12);
+    border-radius: 12px;
+    direction: ltr;               /* changed to left-to-right for English */
+    text-align: left;
+    min-width: 200px;
+    transition: all 0.3s ease;
+}
+.custom-legend:hover {
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.18);
+}
+.legend-header {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid rgba(49, 163, 84, 0.3);
+    letter-spacing: 0.5px;
+}
+.legend-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    transition: transform 0.2s ease;
+}
+.legend-item:last-child {
+    margin-bottom: 0;
+}
+.legend-item:hover {
+    transform: translateX(4px);    /* positive shift for LTR */
+}
+.legend-color-badge {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 10px;           /* margin-right for LTR */
+    box-shadow: inset 0 0 4px rgba(0,0,0,0.2), 0 2px 4px rgba(0,0,0,0.1);
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    flex-shrink: 0;
+}
+.legend-text {
+    font-size: 12.5px;
+    color: #4a4a4a;
+    font-weight: 500;
+    line-height: 1;
+}
+
+/* ---------- Coordinate Box ---------- */
+.leaflet-coordinates-box {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 6px 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    font-size: 13px;
+    color: #333;
+    border: 1px solid #ccc;
+    pointer-events: none;
+    display: flex;
+    gap: 12px;
+    direction: ltr;
+}
+.coordinate-value {
+    font-family: monospace;
+    font-weight: 600;
+}
+
+/* ---------- Find My Location Button ---------- */
+.leaflet-custom-locate-btn {
+    background: #ffffff;
+    width: 34px;
+    height: 34px;
+    line-height: 34px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+    font-size: 18px;
+    color: #d32f2f;
+    display: block;
+    transition: background 0.2s, transform 0.1s;
+    border: 1px solid #ddd;
+}
+.leaflet-custom-locate-btn:hover {
+    background: #f9f9f9;
+    transform: scale(1.05);
+}
+
+/* ---------- Weather Popup ---------- */
+.weather-popup {
+    direction: ltr;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    padding: 10px 5px;
+    min-width: 200px;
+}
+.weather-popup .temp {
+    font-size: 38px;
+    font-weight: 700;
+    color: #d32f2f;
+    line-height: 1.2;
+}
+.weather-popup .desc {
+    font-size: 14px;
+    color: #555;
+    margin: 5px 0 8px;
+}
+.weather-popup .details {
+    display: flex;
+    justify-content: space-around;
+    font-size: 13px;
+    color: #333;
+    border-top: 1px solid #eee;
+    padding-top: 8px;
+    margin-top: 8px;
+}
+.weather-popup .details span {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
